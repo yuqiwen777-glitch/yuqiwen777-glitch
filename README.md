@@ -1,25 +1,32 @@
-# Hi, I'm Yujie 👋
+# Yujie
 
-Software engineering student · AI product builder · 中英双语写作者
+Software engineering student · AI product evaluation · Bilingual writing
 
-我关注 AI 产品里的三个问题。系统忙起来时，用户要等多久？译文流畅时，事实还准确吗？学生需要提示时，模型会不会直接报答案？
+我喜欢把产品问题变成可以复现的实验。下面三个项目分别从教学质量、翻译核查和生成任务调度切入。
 
-### [TutorJury](https://github.com/yuqiwen777-glitch/tutorjury)　AI 教学评测工作台
+## [TutorJury](https://github.com/yuqiwen777-glitch/tutorjury)　能识别学生的错误，就能给出下一步吗？
 
-能指出错误，就能教会学生下一步怎么做吗？在 MRBench 的 300 段数学对话中，GPT4 的错误识别达标率为 94%，可操作性达标率为 46%。复算公开标注，支持导入自己的两个版本做匿名对比、多人复评与分歧分析。
+复算 MRBench 开发集中的 300 段数学对话。GPT4 的错误识别完全达标率为 94%，可操作性为 46%。这些数字来自历史回答的公开标注。也可以导入自己的模型输出，邀请同事独立盲评，对分歧题保存裁决及依据。
 
-[在线评审 ↗](https://yuqiwen777-glitch.github.io/tutorjury/) · [配对分析](https://github.com/yuqiwen777-glitch/tutorjury/blob/main/benchmark.js) · [复算结果](https://github.com/yuqiwen777-glitch/tutorjury/blob/main/results.json) · [测试](https://github.com/yuqiwen777-glitch/tutorjury/blob/main/test.js)
+[打开评测台](https://yuqiwen777-glitch.github.io/tutorjury/?v=3) · [复算结果](https://github.com/yuqiwen777-glitch/tutorjury/blob/main/results.json) · [浏览器测试](https://github.com/yuqiwen777-glitch/tutorjury/blob/main/browser.test.cjs)
 
-### [PageBurst](https://github.com/yuqiwen777-glitch/pageburst)　50 本绘本同时排队，谁先看到第一页？
+## [FactPair](https://github.com/yuqiwen777-glitch/factpair)　数字一个都没少，为什么译文还是错的？
 
-调整并发与失败率，比较两种排队策略。所有绘本在第 0 秒提交。
+上海和广州的新增用户数在译文中互换，全文核对仍会通过。试试按行核对，再查看单位、金额和百分点差异，记录复核意见。
 
-[在线体验 ↗](https://yuqiwen777-glitch.github.io/pageburst/) · [核心算法](https://github.com/yuqiwen777-glitch/pageburst/blob/main/core.js) · [测试](https://github.com/yuqiwen777-glitch/pageburst/blob/main/test.js)
+[核对双语稿件](https://yuqiwen777-glitch.github.io/factpair/) · [匹配逻辑](https://github.com/yuqiwen777-glitch/factpair/blob/main/core.js) · [命令行](https://github.com/yuqiwen777-glitch/factpair/blob/main/cli.js)
 
-### [FactPair](https://github.com/yuqiwen777-glitch/factpair)　译文里，哪个数字变了？
+## [PageBurst](https://github.com/yuqiwen777-glitch/pageburst)　50 本绘本同时生成，先给谁看第一页？
 
-粘贴中英文段落，查找漏译、增译或数值变化。文本只在本地处理。
+默认模拟中，预览优先将首张等待 P95 从 352 秒降到 48 秒，整本完成时间的中位数却增加了 35 秒。可导入自己的服务耗时，重放任务、比较策略并扫描并发容量。
 
-[在线体验 ↗](https://yuqiwen777-glitch.github.io/factpair/) · [核心算法](https://github.com/yuqiwen777-glitch/factpair/blob/main/core.js) · [测试](https://github.com/yuqiwen777-glitch/factpair/blob/main/test.js)
+[运行模拟](https://yuqiwen777-glitch.github.io/pageburst/) · [调度器](https://github.com/yuqiwen777-glitch/pageburst/blob/main/core.js) · [复现实验](https://github.com/yuqiwen777-glitch/pageburst/blob/main/benchmark.js)
 
-Browser-based tools built with AI coding assistance. TutorJury supports public benchmark data and local review files.
+## More projects
+
+| Project | Try it |
+| --- | --- |
+| [CodeLab](https://github.com/yuqiwen777-glitch/codingapp) · React + TypeScript | [在浏览器运行 Python 与 SQLite 练习](https://yuqiwen777-glitch.github.io/codingapp/) |
+| [Healthy Life](https://github.com/yuqiwen777-glitch/healthy-life) · React + TypeScript | [按日记录习惯，比较相邻周期](https://yuqiwen777-glitch.github.io/healthy-life/) |
+
+Built with AI coding assistance. Reproduction steps and limitations are in each repository.
